@@ -1,0 +1,575 @@
+{
+  "metrics": {
+    "A": {
+      "brier": 0.1595924364941503,
+      "log_loss": 0.4840492797524453,
+      "average_precision": 0.706903112451573,
+      "roc_auc": 0.8115220991349545,
+      "mean_prediction": 0.321199004023269
+    },
+    "B3": {
+      "brier": 0.14027293662441032,
+      "log_loss": 0.4370149897197954,
+      "average_precision": 0.7726822308284781,
+      "roc_auc": 0.8490098336443447,
+      "mean_prediction": 0.3235750644582909
+    },
+    "C3": {
+      "brier": 0.14025665039011848,
+      "log_loss": 0.4370514773282291,
+      "average_precision": 0.7728081905266866,
+      "roc_auc": 0.8491142885385149,
+      "mean_prediction": 0.3229882295233427
+    },
+    "Mobility_independence": {
+      "brier": 0.18512892450063193,
+      "log_loss": 0.6415412497652657,
+      "average_precision": 0.6502417448473955,
+      "roc_auc": 0.7543882512754463,
+      "mean_prediction": 0.24306181395346999
+    },
+    "Mobility_CatBoost": {
+      "brier": 0.158706370347818,
+      "log_loss": 0.4817108128536784,
+      "average_precision": 0.7097763738254111,
+      "roc_auc": 0.8136736957674612,
+      "mean_prediction": 0.32311146143389713
+    },
+    "Mobility_trigger": {
+      "brier": 0.13931063049153414,
+      "log_loss": 0.434576503467527,
+      "average_precision": 0.7753035745964382,
+      "roc_auc": 0.8512190863691289,
+      "mean_prediction": 0.32320486475482835
+    }
+  },
+  "comparisons": {
+    "Mobility_CatBoost_minus_A": {
+      "delta": -0.0008860661463322553,
+      "ci95": [
+        -0.00110519637855136,
+        -0.0006645553105833789
+      ],
+      "relative_gain_pct": 0.5552056010904584,
+      "days_better": 28
+    },
+    "B3_minus_Mobility_CatBoost": {
+      "delta": -0.01843343372340772,
+      "ci95": [
+        -0.023466201346426886,
+        -0.013893000822799387
+      ],
+      "relative_gain_pct": 11.614803919344473,
+      "days_better": 30
+    },
+    "Mobility_trigger_minus_Mobility_CatBoost": {
+      "delta": -0.019395739856283907,
+      "ci95": [
+        -0.024199331155138143,
+        -0.01507768008083783
+      ],
+      "relative_gain_pct": 12.221147653856965,
+      "days_better": 30
+    },
+    "Mobility_trigger_minus_C3": {
+      "delta": -0.0009460198985843323,
+      "ci95": [
+        -0.0011668421939841347,
+        -0.0007164645648156841
+      ],
+      "relative_gain_pct": 0.6744920087233043,
+      "days_better": 27
+    },
+    "Mobility_CatBoost_minus_Mobility_independence": {
+      "delta": -0.026422554152813915,
+      "ci95": [
+        -0.032182458196438474,
+        -0.021305848954861307
+      ],
+      "relative_gain_pct": 14.27251534253024,
+      "days_better": 30
+    }
+  },
+  "daily": [
+    {
+      "september_day": 1,
+      "n": 16122,
+      "A": 0.16163082375356738,
+      "B3": 0.11644471278064876,
+      "C3": 0.11670332237926408,
+      "Mobility_independence": 0.22561635924327753,
+      "Mobility_CatBoost": 0.16120034711235443,
+      "Mobility_trigger": 0.1166560629921536
+    },
+    {
+      "september_day": 2,
+      "n": 18486,
+      "A": 0.1708072815952018,
+      "B3": 0.13378594803543803,
+      "C3": 0.13413910592497838,
+      "Mobility_independence": 0.21493230451328504,
+      "Mobility_CatBoost": 0.17071681557871055,
+      "Mobility_trigger": 0.1344410791690303
+    },
+    {
+      "september_day": 3,
+      "n": 13378,
+      "A": 0.14742703596265344,
+      "B3": 0.13662482790792493,
+      "C3": 0.13644678392797538,
+      "Mobility_independence": 0.16664529177512427,
+      "Mobility_CatBoost": 0.14631543733419988,
+      "Mobility_trigger": 0.13543167958754287
+    },
+    {
+      "september_day": 4,
+      "n": 18223,
+      "A": 0.15773539264327746,
+      "B3": 0.14919693108326348,
+      "C3": 0.14896586681395704,
+      "Mobility_independence": 0.16957831085695171,
+      "Mobility_CatBoost": 0.15575794997861903,
+      "Mobility_trigger": 0.14711696553049733
+    },
+    {
+      "september_day": 5,
+      "n": 19914,
+      "A": 0.1661864058857865,
+      "B3": 0.15508652695126093,
+      "C3": 0.15501975872238655,
+      "Mobility_independence": 0.1846896891975251,
+      "Mobility_CatBoost": 0.16473459758820105,
+      "Mobility_trigger": 0.15356583770336218
+    },
+    {
+      "september_day": 6,
+      "n": 16974,
+      "A": 0.15556552210513183,
+      "B3": 0.1394811834128775,
+      "C3": 0.13936416457183695,
+      "Mobility_independence": 0.17796301800832184,
+      "Mobility_CatBoost": 0.15420607860235586,
+      "Mobility_trigger": 0.1380809132330885
+    },
+    {
+      "september_day": 7,
+      "n": 18252,
+      "A": 0.1699593618858276,
+      "B3": 0.1322973142286072,
+      "C3": 0.13221172060197606,
+      "Mobility_independence": 0.20999517855255215,
+      "Mobility_CatBoost": 0.169806899826643,
+      "Mobility_trigger": 0.1317711740745
+    },
+    {
+      "september_day": 8,
+      "n": 10373,
+      "A": 0.1461226543273735,
+      "B3": 0.10599931017929153,
+      "C3": 0.10594607149168515,
+      "Mobility_independence": 0.19840048038647204,
+      "Mobility_CatBoost": 0.1458474394786319,
+      "Mobility_trigger": 0.10567868523399557
+    },
+    {
+      "september_day": 9,
+      "n": 16886,
+      "A": 0.15741847314793078,
+      "B3": 0.14660272704975505,
+      "C3": 0.14649863580298464,
+      "Mobility_independence": 0.17308342725853493,
+      "Mobility_CatBoost": 0.15626737955622097,
+      "Mobility_trigger": 0.14508846244269294
+    },
+    {
+      "september_day": 10,
+      "n": 18160,
+      "A": 0.16216368062001904,
+      "B3": 0.15265618351193905,
+      "C3": 0.1525895771863689,
+      "Mobility_independence": 0.17696801031933626,
+      "Mobility_CatBoost": 0.16110152165815816,
+      "Mobility_trigger": 0.1515731713926666
+    },
+    {
+      "september_day": 11,
+      "n": 18004,
+      "A": 0.15701030527595866,
+      "B3": 0.148419562725197,
+      "C3": 0.14823793101065194,
+      "Mobility_independence": 0.16856624892135424,
+      "Mobility_CatBoost": 0.15541074769346686,
+      "Mobility_trigger": 0.14679207699958324
+    },
+    {
+      "september_day": 12,
+      "n": 17621,
+      "A": 0.1584920337088389,
+      "B3": 0.14630115183371453,
+      "C3": 0.14628807943663322,
+      "Mobility_independence": 0.17298544180694392,
+      "Mobility_CatBoost": 0.1572026437477761,
+      "Mobility_trigger": 0.14465344966561539
+    },
+    {
+      "september_day": 13,
+      "n": 16341,
+      "A": 0.16375734450767185,
+      "B3": 0.14461666345321122,
+      "C3": 0.14449586030250774,
+      "Mobility_independence": 0.18915602935947995,
+      "Mobility_CatBoost": 0.16314762559984217,
+      "Mobility_trigger": 0.14375327324395865
+    },
+    {
+      "september_day": 14,
+      "n": 20417,
+      "A": 0.17418981555769608,
+      "B3": 0.1330165464994185,
+      "C3": 0.13347417842825782,
+      "Mobility_independence": 0.22055172217069008,
+      "Mobility_CatBoost": 0.17404871518928844,
+      "Mobility_trigger": 0.13316582826286902
+    },
+    {
+      "september_day": 15,
+      "n": 13331,
+      "A": 0.16371099437877687,
+      "B3": 0.12131637736029446,
+      "C3": 0.1212765348709885,
+      "Mobility_independence": 0.217767540865543,
+      "Mobility_CatBoost": 0.16374996101634648,
+      "Mobility_trigger": 0.12144040968079577
+    },
+    {
+      "september_day": 16,
+      "n": 17557,
+      "A": 0.15916795363961572,
+      "B3": 0.14694191271422943,
+      "C3": 0.14688665750873028,
+      "Mobility_independence": 0.17707202236375744,
+      "Mobility_CatBoost": 0.15844002875898652,
+      "Mobility_trigger": 0.14592573330274894
+    },
+    {
+      "september_day": 17,
+      "n": 18886,
+      "A": 0.16024441788405644,
+      "B3": 0.15117333356849239,
+      "C3": 0.15066209365467415,
+      "Mobility_independence": 0.1726839039530403,
+      "Mobility_CatBoost": 0.15825982744299633,
+      "Mobility_trigger": 0.1485860329344182
+    },
+    {
+      "september_day": 18,
+      "n": 19418,
+      "A": 0.16080484373813358,
+      "B3": 0.15069342696494448,
+      "C3": 0.1506375413012988,
+      "Mobility_independence": 0.1755293967216818,
+      "Mobility_CatBoost": 0.15959739042707802,
+      "Mobility_trigger": 0.14920734077490824
+    },
+    {
+      "september_day": 19,
+      "n": 19451,
+      "A": 0.1614080641092648,
+      "B3": 0.15074482282420903,
+      "C3": 0.15099318082269078,
+      "Mobility_independence": 0.1749551476968248,
+      "Mobility_CatBoost": 0.16070236580921743,
+      "Mobility_trigger": 0.1498847043137021
+    },
+    {
+      "september_day": 20,
+      "n": 19700,
+      "A": 0.16436815996646326,
+      "B3": 0.1459866221683423,
+      "C3": 0.1462564213691746,
+      "Mobility_independence": 0.18998395543066118,
+      "Mobility_CatBoost": 0.16412338751027475,
+      "Mobility_trigger": 0.14555684619862028
+    },
+    {
+      "september_day": 21,
+      "n": 14272,
+      "A": 0.16107032126451734,
+      "B3": 0.12246513728450054,
+      "C3": 0.12257134330857616,
+      "Mobility_independence": 0.2155033293354411,
+      "Mobility_CatBoost": 0.16142414244832737,
+      "Mobility_trigger": 0.12288226813373516
+    },
+    {
+      "september_day": 22,
+      "n": 6888,
+      "A": 0.13012809827254757,
+      "B3": 0.09422698212337123,
+      "C3": 0.09397457527656373,
+      "Mobility_independence": 0.17337259496398968,
+      "Mobility_CatBoost": 0.12976779508015635,
+      "Mobility_trigger": 0.09372664077942329
+    },
+    {
+      "september_day": 23,
+      "n": 18632,
+      "A": 0.1582521791663527,
+      "B3": 0.14831306106411368,
+      "C3": 0.148388332601261,
+      "Mobility_independence": 0.17235785781676102,
+      "Mobility_CatBoost": 0.15749537019551385,
+      "Mobility_trigger": 0.14738895518996586
+    },
+    {
+      "september_day": 24,
+      "n": 19634,
+      "A": 0.1640546453050215,
+      "B3": 0.1544724126472464,
+      "C3": 0.15451181377528744,
+      "Mobility_independence": 0.17682061770851473,
+      "Mobility_CatBoost": 0.16273594366571,
+      "Mobility_trigger": 0.15296988826739857
+    },
+    {
+      "september_day": 25,
+      "n": 18249,
+      "A": 0.15743386742402055,
+      "B3": 0.14880571121490468,
+      "C3": 0.14868626595733095,
+      "Mobility_independence": 0.16829596094582983,
+      "Mobility_CatBoost": 0.1563738042674743,
+      "Mobility_trigger": 0.1473876817250303
+    },
+    {
+      "september_day": 26,
+      "n": 19126,
+      "A": 0.1638061020715511,
+      "B3": 0.1519381984771478,
+      "C3": 0.15181895825206168,
+      "Mobility_independence": 0.17918528662991276,
+      "Mobility_CatBoost": 0.16272596471654788,
+      "Mobility_trigger": 0.15098134602846822
+    },
+    {
+      "september_day": 27,
+      "n": 9107,
+      "A": 0.1379677114615388,
+      "B3": 0.1308889488621923,
+      "C3": 0.13054928062554885,
+      "Mobility_independence": 0.15709676790390256,
+      "Mobility_CatBoost": 0.13631434310835885,
+      "Mobility_trigger": 0.1291112717018971
+    },
+    {
+      "september_day": 28,
+      "n": 9206,
+      "A": 0.14124666418592655,
+      "B3": 0.09763218794851618,
+      "C3": 0.09728567697996503,
+      "Mobility_independence": 0.19486848182159294,
+      "Mobility_CatBoost": 0.14123430392308758,
+      "Mobility_trigger": 0.09694880233569063
+    },
+    {
+      "september_day": 29,
+      "n": 8246,
+      "A": 0.13696155577384822,
+      "B3": 0.10075110150428225,
+      "C3": 0.10078762484173351,
+      "Mobility_independence": 0.18787585840619786,
+      "Mobility_CatBoost": 0.13657739723340548,
+      "Mobility_trigger": 0.10060009004632034
+    },
+    {
+      "september_day": 30,
+      "n": 18205,
+      "A": 0.15692900219180417,
+      "B3": 0.14473735187388198,
+      "C3": 0.14490453910998896,
+      "Mobility_independence": 0.17320870318334394,
+      "Mobility_CatBoost": 0.15552260166128326,
+      "Mobility_trigger": 0.14366934281291877
+    }
+  ],
+  "city": "Chicago",
+  "stage": "16",
+  "H": 180,
+  "post_hoc": true,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "catboost": "1.2.10"
+  },
+  "settings": {
+    "A": {
+      "source": "verified original 07 replay"
+    },
+    "B3": {
+      "source": "verified original 07 replay"
+    },
+    "C3": {
+      "params": {
+        "iterations": 250,
+        "depth": 6,
+        "learning_rate": 0.08,
+        "l2_leaf_reg": 5,
+        "loss_function": "Logloss",
+        "random_seed": 42,
+        "thread_count": 4,
+        "task_type": "CPU",
+        "has_time": true,
+        "allow_writing_files": false,
+        "verbose": false
+      },
+      "features": [
+        "o",
+        "d",
+        "casual",
+        "batch",
+        "duration",
+        "roundtrip",
+        "weekday",
+        "weekend",
+        "hour",
+        "clock_sin",
+        "clock_cos",
+        "in_3m",
+        "in_5m",
+        "in_15m",
+        "in_30m",
+        "in_60m",
+        "in_since",
+        "out_3m",
+        "out_5m",
+        "out_15m",
+        "out_30m",
+        "out_60m",
+        "out_since",
+        "active_2h",
+        "expected",
+        "max_p",
+        "p_any",
+        "active_origin_2h",
+        "active_long",
+        "near_active",
+        "min_gap",
+        "same_type",
+        "mean_gap"
+      ]
+    },
+    "Mobility_independence": {
+      "pools": "type -> origin/type -> origin/type/4h departure bin/weekend",
+      "lambda": 20,
+      "reference": "Aug 1-7; uniform 7380s observation eligibility",
+      "formula": "1-product(1-p_i)",
+      "maximum_active_age_seconds": 7199
+    },
+    "Mobility_CatBoost": {
+      "params": {
+        "iterations": 250,
+        "depth": 6,
+        "learning_rate": 0.08,
+        "l2_leaf_reg": 5,
+        "loss_function": "Logloss",
+        "random_seed": 42,
+        "thread_count": 3,
+        "task_type": "CPU",
+        "has_time": true,
+        "allow_writing_files": false,
+        "verbose": false
+      },
+      "features": [
+        "o",
+        "d",
+        "casual",
+        "batch",
+        "duration",
+        "roundtrip",
+        "weekday",
+        "weekend",
+        "hour",
+        "clock_sin",
+        "clock_cos",
+        "in_3m",
+        "in_5m",
+        "in_15m",
+        "in_30m",
+        "in_60m",
+        "in_since",
+        "out_3m",
+        "out_5m",
+        "out_15m",
+        "out_30m",
+        "out_60m",
+        "out_since",
+        "active_2h",
+        "expected",
+        "max_p",
+        "p_any",
+        "active_origin_2h",
+        "active_long"
+      ]
+    },
+    "Mobility_trigger": {
+      "params": {
+        "iterations": 250,
+        "depth": 6,
+        "learning_rate": 0.08,
+        "l2_leaf_reg": 5,
+        "loss_function": "Logloss",
+        "random_seed": 42,
+        "thread_count": 3,
+        "task_type": "CPU",
+        "has_time": true,
+        "allow_writing_files": false,
+        "verbose": false
+      },
+      "features": [
+        "o",
+        "d",
+        "casual",
+        "batch",
+        "duration",
+        "roundtrip",
+        "weekday",
+        "weekend",
+        "hour",
+        "clock_sin",
+        "clock_cos",
+        "in_3m",
+        "in_5m",
+        "in_15m",
+        "in_30m",
+        "in_60m",
+        "in_since",
+        "out_3m",
+        "out_5m",
+        "out_15m",
+        "out_30m",
+        "out_60m",
+        "out_since",
+        "active_2h",
+        "expected",
+        "max_p",
+        "p_any",
+        "active_origin_2h",
+        "active_long",
+        "near_active",
+        "min_gap",
+        "same_type",
+        "mean_gap"
+      ]
+    }
+  },
+  "validation_brier": {
+    "C3": 0.14300623723592207,
+    "Mobility_independence": 0.19024836383518903,
+    "Mobility_CatBoost": 0.1630354601845865,
+    "Mobility_trigger": 0.1420536428274332
+  },
+  "source": "Yang et al., Mobility Modeling and Data-Driven Closed-Loop Prediction in Bike-Sharing Systems; adaptation, not exact reproduction",
+  "checks": 12
+}

@@ -1,0 +1,572 @@
+{
+  "metrics": {
+    "CatBoost_A": {
+      "brier": 0.17335057276184554,
+      "log_loss": 0.5187041178762363,
+      "average_precision": 0.6245619072567008,
+      "roc_auc": 0.7656235973547652,
+      "mean_prediction": 0.30988776035292714
+    },
+    "CatBoost_B3": {
+      "brier": 0.15779051326332388,
+      "log_loss": 0.48205035324730955,
+      "average_precision": 0.6952994434876459,
+      "roc_auc": 0.8026896794169577,
+      "mean_prediction": 0.30686053642563776
+    },
+    "MLP_A": {
+      "brier": 0.17722565840983556,
+      "log_loss": 0.5291315289890851,
+      "average_precision": 0.6091016489441289,
+      "roc_auc": 0.7549635561636904,
+      "mean_prediction": 0.30035993550568985
+    },
+    "MLP_C3": {
+      "brier": 0.16146735387499722,
+      "log_loss": 0.49197380811415875,
+      "average_precision": 0.6811034338605663,
+      "roc_auc": 0.794047948502107,
+      "mean_prediction": 0.30888482343665646
+    },
+    "DeepSets_Candidates": {
+      "brier": 0.15861178722627609,
+      "log_loss": 0.4847622924423183,
+      "average_precision": 0.6925158101313473,
+      "roc_auc": 0.8008404536200443,
+      "mean_prediction": 0.30751351573586855
+    },
+    "DeepSets_Origin": {
+      "brier": 0.15836980799622263,
+      "log_loss": 0.4839959131804762,
+      "average_precision": 0.6919450199433482,
+      "roc_auc": 0.8017473509183609,
+      "mean_prediction": 0.3141363104612914
+    }
+  },
+  "comparisons": {
+    "MLP_C3_minus_MLP_A": {
+      "delta": -0.015758304534838327,
+      "ci95": [
+        -0.02059854170748292,
+        -0.01158640542071964
+      ],
+      "relative_gain_pct": 8.891660878131505,
+      "days_better": 30
+    },
+    "DeepSets_Candidates_minus_MLP_A": {
+      "delta": -0.01861387118355946,
+      "ci95": [
+        -0.023700151888081403,
+        -0.01416227380556657
+      ],
+      "relative_gain_pct": 10.50292116309409,
+      "days_better": 30
+    },
+    "DeepSets_Origin_minus_MLP_A": {
+      "delta": -0.018855850413612915,
+      "ci95": [
+        -0.02412513165021522,
+        -0.014267464119201639
+      ],
+      "relative_gain_pct": 10.63945852017016,
+      "days_better": 30
+    },
+    "DeepSets_Candidates_minus_MLP_C3": {
+      "delta": -0.0028555666487211306,
+      "ci95": [
+        -0.0032091241368156394,
+        -0.0025291262448640245
+      ],
+      "relative_gain_pct": 1.7685102159609414,
+      "days_better": 30
+    },
+    "DeepSets_Origin_minus_MLP_C3": {
+      "delta": -0.0030975458787745897,
+      "ci95": [
+        -0.0035810447114464905,
+        -0.0026825934506764307
+      ],
+      "relative_gain_pct": 1.9183728502621087,
+      "days_better": 30
+    },
+    "DeepSets_Origin_minus_DeepSets_Candidates": {
+      "delta": -0.00024197923005345903,
+      "ci95": [
+        -0.0004446488152589316,
+        -7.06108049593241e-05
+      ],
+      "relative_gain_pct": 0.15256068561175135,
+      "days_better": 19
+    },
+    "DeepSets_Origin_minus_CatBoost_B3": {
+      "delta": 0.0005792947328987376,
+      "ci95": [
+        0.0003858122681668984,
+        0.0007787936032642174
+      ],
+      "relative_gain_pct": -0.36712899965791945,
+      "days_better": 6
+    },
+    "DeepSets_Candidates_minus_CatBoost_B3": {
+      "delta": 0.0008212739629521967,
+      "ci95": [
+        0.0006193141042690584,
+        0.001053910716087244
+      ],
+      "relative_gain_pct": -0.5204837388301278,
+      "days_better": 2
+    }
+  },
+  "daily": [
+    {
+      "september_day": 1,
+      "n": 9637,
+      "CatBoost_A": 0.17877353483917657,
+      "CatBoost_B3": 0.13355149888712506,
+      "MLP_A": 0.18886645654322778,
+      "MLP_C3": 0.13861358158042886,
+      "DeepSets_Candidates": 0.13503270045762614,
+      "DeepSets_Origin": 0.1348565478063206
+    },
+    {
+      "september_day": 2,
+      "n": 6880,
+      "CatBoost_A": 0.1620945598203695,
+      "CatBoost_B3": 0.12641609314215527,
+      "MLP_A": 0.1749764982628057,
+      "MLP_C3": 0.13334617387936962,
+      "DeepSets_Candidates": 0.13058967032110835,
+      "DeepSets_Origin": 0.12796574640867653
+    },
+    {
+      "september_day": 3,
+      "n": 13297,
+      "CatBoost_A": 0.1751756673767829,
+      "CatBoost_B3": 0.16388819082075576,
+      "MLP_A": 0.1781832054277225,
+      "MLP_C3": 0.16657915860819256,
+      "DeepSets_Candidates": 0.1643891989897226,
+      "DeepSets_Origin": 0.16375963678899513
+    },
+    {
+      "september_day": 4,
+      "n": 11780,
+      "CatBoost_A": 0.16585521075010173,
+      "CatBoost_B3": 0.15851156112414633,
+      "MLP_A": 0.16869328095474295,
+      "MLP_C3": 0.1614861885299882,
+      "DeepSets_Candidates": 0.15906566906590677,
+      "DeepSets_Origin": 0.15882806503394598
+    },
+    {
+      "september_day": 5,
+      "n": 13593,
+      "CatBoost_A": 0.17407533445644444,
+      "CatBoost_B3": 0.16592789478563308,
+      "MLP_A": 0.1772569825677238,
+      "MLP_C3": 0.16915019782647128,
+      "DeepSets_Candidates": 0.1666021028118558,
+      "DeepSets_Origin": 0.1667353899222957
+    },
+    {
+      "september_day": 6,
+      "n": 12819,
+      "CatBoost_A": 0.17228097678095888,
+      "CatBoost_B3": 0.16019791821463766,
+      "MLP_A": 0.1752152196966282,
+      "MLP_C3": 0.16343304023493235,
+      "DeepSets_Candidates": 0.16106156243407221,
+      "DeepSets_Origin": 0.1608934174262748
+    },
+    {
+      "september_day": 7,
+      "n": 9547,
+      "CatBoost_A": 0.17382218933908414,
+      "CatBoost_B3": 0.13670736145398707,
+      "MLP_A": 0.1807536640058653,
+      "MLP_C3": 0.14098529830271658,
+      "DeepSets_Candidates": 0.13669552820421227,
+      "DeepSets_Origin": 0.13604772698399428
+    },
+    {
+      "september_day": 8,
+      "n": 10679,
+      "CatBoost_A": 0.17852720294438612,
+      "CatBoost_B3": 0.14441581195552805,
+      "MLP_A": 0.1848578106863546,
+      "MLP_C3": 0.15082354554219357,
+      "DeepSets_Candidates": 0.1465523856484218,
+      "DeepSets_Origin": 0.14547498683869417
+    },
+    {
+      "september_day": 9,
+      "n": 13114,
+      "CatBoost_A": 0.17448078976501435,
+      "CatBoost_B3": 0.16458967693357462,
+      "MLP_A": 0.17716982624339894,
+      "MLP_C3": 0.16630363446884688,
+      "DeepSets_Candidates": 0.16493449227842277,
+      "DeepSets_Origin": 0.16499409701238799
+    },
+    {
+      "september_day": 10,
+      "n": 13039,
+      "CatBoost_A": 0.17130793728579996,
+      "CatBoost_B3": 0.1649025523435024,
+      "MLP_A": 0.17320252444590248,
+      "MLP_C3": 0.1669894777380987,
+      "DeepSets_Candidates": 0.16525808318360277,
+      "DeepSets_Origin": 0.1653084251089873
+    },
+    {
+      "september_day": 11,
+      "n": 13595,
+      "CatBoost_A": 0.1740372549316598,
+      "CatBoost_B3": 0.16668287852152647,
+      "MLP_A": 0.176431944430955,
+      "MLP_C3": 0.17038087247624076,
+      "DeepSets_Candidates": 0.16730165984049353,
+      "DeepSets_Origin": 0.16751662572637785
+    },
+    {
+      "september_day": 12,
+      "n": 10573,
+      "CatBoost_A": 0.1574385882971764,
+      "CatBoost_B3": 0.1523524792887392,
+      "MLP_A": 0.16026036385200612,
+      "MLP_C3": 0.15655738151906853,
+      "DeepSets_Candidates": 0.15372158150785573,
+      "DeepSets_Origin": 0.15370363715276777
+    },
+    {
+      "september_day": 13,
+      "n": 13018,
+      "CatBoost_A": 0.17120848947111172,
+      "CatBoost_B3": 0.16080327426030777,
+      "MLP_A": 0.1751276914802282,
+      "MLP_C3": 0.164815712113217,
+      "DeepSets_Candidates": 0.16180900773810164,
+      "DeepSets_Origin": 0.16203906434392526
+    },
+    {
+      "september_day": 14,
+      "n": 8665,
+      "CatBoost_A": 0.16801819612074975,
+      "CatBoost_B3": 0.13619190242127305,
+      "MLP_A": 0.17453299385586007,
+      "MLP_C3": 0.1414729504250728,
+      "DeepSets_Candidates": 0.13702817455751876,
+      "DeepSets_Origin": 0.13670990360700355
+    },
+    {
+      "september_day": 15,
+      "n": 10801,
+      "CatBoost_A": 0.18217649632936772,
+      "CatBoost_B3": 0.15147747723280786,
+      "MLP_A": 0.18875621517622793,
+      "MLP_C3": 0.15731130526030515,
+      "DeepSets_Candidates": 0.1522683188823563,
+      "DeepSets_Origin": 0.1511444052656109
+    },
+    {
+      "september_day": 16,
+      "n": 12842,
+      "CatBoost_A": 0.17005484273083038,
+      "CatBoost_B3": 0.16315066218623345,
+      "MLP_A": 0.1723280618827911,
+      "MLP_C3": 0.1652565657000327,
+      "DeepSets_Candidates": 0.16280525432446313,
+      "DeepSets_Origin": 0.1629549386987612
+    },
+    {
+      "september_day": 17,
+      "n": 13348,
+      "CatBoost_A": 0.17252148942965162,
+      "CatBoost_B3": 0.1660470337852169,
+      "MLP_A": 0.17513892185307214,
+      "MLP_C3": 0.16790076594356312,
+      "DeepSets_Candidates": 0.1667378912677562,
+      "DeepSets_Origin": 0.16639934396920122
+    },
+    {
+      "september_day": 18,
+      "n": 13235,
+      "CatBoost_A": 0.17439732588301388,
+      "CatBoost_B3": 0.16813079378323892,
+      "MLP_A": 0.1768297858742078,
+      "MLP_C3": 0.1708769585740476,
+      "DeepSets_Candidates": 0.1684720748994431,
+      "DeepSets_Origin": 0.16853015542938368
+    },
+    {
+      "september_day": 19,
+      "n": 13506,
+      "CatBoost_A": 0.17375533922534028,
+      "CatBoost_B3": 0.16749177779166505,
+      "MLP_A": 0.17656901727117194,
+      "MLP_C3": 0.17037105261417862,
+      "DeepSets_Candidates": 0.16832108689059644,
+      "DeepSets_Origin": 0.16807590827963942
+    },
+    {
+      "september_day": 20,
+      "n": 14137,
+      "CatBoost_A": 0.18151318781701004,
+      "CatBoost_B3": 0.16995454491813553,
+      "MLP_A": 0.18522398838858595,
+      "MLP_C3": 0.173522931528202,
+      "DeepSets_Candidates": 0.17098039398965587,
+      "DeepSets_Origin": 0.17086725910007033
+    },
+    {
+      "september_day": 21,
+      "n": 12278,
+      "CatBoost_A": 0.1843571537348028,
+      "CatBoost_B3": 0.15244015776086767,
+      "MLP_A": 0.18999988036797646,
+      "MLP_C3": 0.1586200070452866,
+      "DeepSets_Candidates": 0.15379898699836886,
+      "DeepSets_Origin": 0.15213801476462255
+    },
+    {
+      "september_day": 22,
+      "n": 11277,
+      "CatBoost_A": 0.18362575123398267,
+      "CatBoost_B3": 0.14933433383569872,
+      "MLP_A": 0.18927782361567996,
+      "MLP_C3": 0.15409424397505658,
+      "DeepSets_Candidates": 0.1503029094177265,
+      "DeepSets_Origin": 0.14999285058769388
+    },
+    {
+      "september_day": 23,
+      "n": 13191,
+      "CatBoost_A": 0.16886348465949036,
+      "CatBoost_B3": 0.1611517489130394,
+      "MLP_A": 0.17205937820085265,
+      "MLP_C3": 0.1648416017853966,
+      "DeepSets_Candidates": 0.16187829198254602,
+      "DeepSets_Origin": 0.16163719589024478
+    },
+    {
+      "september_day": 24,
+      "n": 13381,
+      "CatBoost_A": 0.1709211219955264,
+      "CatBoost_B3": 0.1652791374089062,
+      "MLP_A": 0.1730385464894405,
+      "MLP_C3": 0.16815000677086772,
+      "DeepSets_Candidates": 0.16552062805628856,
+      "DeepSets_Origin": 0.16580866958451934
+    },
+    {
+      "september_day": 25,
+      "n": 13494,
+      "CatBoost_A": 0.17075448145742605,
+      "CatBoost_B3": 0.16559467040466316,
+      "MLP_A": 0.17256128991689115,
+      "MLP_C3": 0.16838073683804713,
+      "DeepSets_Candidates": 0.16595099976746425,
+      "DeepSets_Origin": 0.1663216721820164
+    },
+    {
+      "september_day": 26,
+      "n": 10903,
+      "CatBoost_A": 0.16174827898800137,
+      "CatBoost_B3": 0.15662466262315747,
+      "MLP_A": 0.16435226402546999,
+      "MLP_C3": 0.16053213057734847,
+      "DeepSets_Candidates": 0.15792592730572408,
+      "DeepSets_Origin": 0.15803957560785387
+    },
+    {
+      "september_day": 27,
+      "n": 13882,
+      "CatBoost_A": 0.1769408580047473,
+      "CatBoost_B3": 0.16469536882526906,
+      "MLP_A": 0.18002065742873433,
+      "MLP_C3": 0.16738973187568001,
+      "DeepSets_Candidates": 0.16507720786964897,
+      "DeepSets_Origin": 0.1645949643979181
+    },
+    {
+      "september_day": 28,
+      "n": 11812,
+      "CatBoost_A": 0.1822331649147151,
+      "CatBoost_B3": 0.14389849320821496,
+      "MLP_A": 0.18750287173844976,
+      "MLP_C3": 0.1498008054765833,
+      "DeepSets_Candidates": 0.14561534278557986,
+      "DeepSets_Origin": 0.1453221341670109
+    },
+    {
+      "september_day": 29,
+      "n": 10639,
+      "CatBoost_A": 0.17811175123137943,
+      "CatBoost_B3": 0.14875160966659245,
+      "MLP_A": 0.18337152941660573,
+      "MLP_C3": 0.15391597350044608,
+      "DeepSets_Candidates": 0.1499931195822463,
+      "DeepSets_Origin": 0.15033191440800792
+    },
+    {
+      "september_day": 30,
+      "n": 11962,
+      "CatBoost_A": 0.16484326204504834,
+      "CatBoost_B3": 0.15802169654811332,
+      "MLP_A": 0.16649272332218792,
+      "MLP_C3": 0.15998084732053233,
+      "DeepSets_Candidates": 0.15828606487851213,
+      "DeepSets_Origin": 0.15825403429726914
+    }
+  ],
+  "city": "Boston",
+  "stage": "17",
+  "H": 180,
+  "post_hoc": true,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "catboost": "1.2.10"
+  },
+  "settings": {
+    "CatBoost_A": {
+      "source": "verified 07 replay"
+    },
+    "CatBoost_B3": {
+      "source": "verified 07 replay"
+    },
+    "MLP_A": {
+      "seed": 42,
+      "epochs": 12,
+      "selected_epoch": 12,
+      "batch": 1024,
+      "optimizer": "AdamW lr=.001 wd=.0001",
+      "validation_curve": [
+        0.17699654515681187,
+        0.175034663907639,
+        0.17357520494927137,
+        0.17294491002838785,
+        0.17260547857849362,
+        0.171405075365266,
+        0.17125535742224715,
+        0.1708068748740752,
+        0.17109408107106636,
+        0.17037192845306443,
+        0.1701872481940812,
+        0.16995989740583095
+      ],
+      "parameters": 9197,
+      "set_items": [],
+      "set_pool": null
+    },
+    "MLP_C3": {
+      "seed": 42,
+      "epochs": 12,
+      "selected_epoch": 11,
+      "batch": 1024,
+      "optimizer": "AdamW lr=.001 wd=.0001",
+      "validation_curve": [
+        0.15450234481975883,
+        0.15130440275756823,
+        0.15062973835615776,
+        0.15033899083087804,
+        0.15030332620647066,
+        0.15028960257517854,
+        0.1496642417336002,
+        0.1497480646693771,
+        0.1496672043885178,
+        0.14955852100797803,
+        0.14929814616991077,
+        0.1495275309369579
+      ],
+      "parameters": 9453,
+      "set_items": [],
+      "set_pool": null
+    },
+    "DeepSets_Candidates": {
+      "seed": 42,
+      "epochs": 12,
+      "selected_epoch": 9,
+      "batch": 1024,
+      "optimizer": "AdamW lr=.001 wd=.0001",
+      "validation_curve": [
+        0.14913931454641666,
+        0.14740633517562032,
+        0.14695457906780826,
+        0.14688748748846134,
+        0.14660592738343284,
+        0.14666031407025232,
+        0.14677436202076988,
+        0.1465145662653787,
+        0.14650194397371621,
+        0.14683748633927304,
+        0.14663107077490917,
+        0.14700832177984643
+      ],
+      "parameters": 13349,
+      "set_items": [
+        "signed_log_gap",
+        "absolute_log_gap",
+        "log_age",
+        "user_type",
+        "same_type",
+        "within_180s"
+      ],
+      "set_pool": "log1p(sum(phi)), mean(phi), log1p(n)"
+    },
+    "DeepSets_Origin": {
+      "seed": 42,
+      "epochs": 12,
+      "selected_epoch": 8,
+      "batch": 1024,
+      "optimizer": "AdamW lr=.001 wd=.0001",
+      "validation_curve": [
+        0.15146500733219262,
+        0.1480894488688456,
+        0.1469189951063585,
+        0.14673306098760336,
+        0.14639678564189465,
+        0.14682856197848584,
+        0.14649309701417582,
+        0.14600686100541055,
+        0.14604482823352943,
+        0.146584770471944,
+        0.146082033416235,
+        0.14622766180875293
+      ],
+      "parameters": 13349,
+      "set_items": [
+        "signed_log_gap",
+        "absolute_log_gap",
+        "log_age",
+        "user_type",
+        "same_type",
+        "within_180s"
+      ],
+      "set_pool": "log1p(sum(phi)), mean(phi), log1p(n)"
+    }
+  },
+  "validation_brier": {
+    "MLP_A": 0.16995989740583095,
+    "MLP_C3": 0.14929814616991077,
+    "DeepSets_Candidates": 0.14650194397371621,
+    "DeepSets_Origin": 0.14600686100541055
+  },
+  "torch": "2.16.0+cpu",
+  "set_audits": 20,
+  "configuration": "same context and anchor embeddings, 12 epochs, validation-only selection, same fixed H=180 and W=180",
+  "sets": {
+    "candidate": {
+      "items": 375764,
+      "max_count": 24,
+      "mean_count": 0.5400335720937719
+    },
+    "same_origin": {
+      "items": 1468304,
+      "max_count": 50,
+      "mean_count": 2.1101900502431676
+    }
+  }
+}

@@ -1,0 +1,23 @@
+[paths]
+data = "data"
+run = "runs/default"
+
+[protocol]
+reference = "2019-08-01/07"
+training = "2019-08-08/21"
+validation = "2019-08-22/31"
+test = "2019-09-01/30"
+forward_test = "2019-10-01/31"
+horizon_seconds = 180
+departure_window_seconds = 180
+seed = 42
+bootstrap_draws = 5000
+
+[execution]
+experiments = [
+    "ablation", "event_baselines", "horizon_sensitivity", "diagnostics",
+    "feature_decomposition", "classifier_comparison", "trigger_controls",
+    "candidate_indicator", "individual_baselines", "one_minute_baseline",
+    "parameter_sensitivity", "mechanism_analysis", "mobility_baseline",
+    "deep_sets", "seed_crossfitting", "forward_holdout"
+]

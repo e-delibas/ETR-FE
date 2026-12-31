@@ -1,0 +1,8 @@
+# 19 — locked forward temporal test
+Pre-analysis lock, 30 December 2026, before downloading or inspecting October data.
+- Test cities: Chicago (Divvy) and Boston (Bluebikes), 1–31 October 2019 local timestamps. Use all October qualifying return anchors; an event whose 180-second label window crosses November 1 cannot be an anchor.
+- Freeze original seed-42 A and B3 CatBoost trained Aug 8–21, their feature lists, 1–7 Aug landmark estimates, pair tables, H=W=180 s and all source protocol constants. No October or September labels used to refit, calibrate, tune, or select the deployed models. Use previous A/B3 CBM only if artifact and checksummed predictions match the original 07 provenance; otherwise strictly rebuild from prior August features.
+- October records serve only as online-observation replay and outcome evaluation, with August–September departure records carried in. Strict history t'<t and active status s<=t<e. Preserve representative tie rule.
+- Primary comparison: B3 minus A October Brier; paired bootstrap of 31 whole calendar days, 5000 draws seed 42; also report AP, AUC, log loss, mean prediction, positive rate, daily wins. No results-based exclusions.
+- September reference values are for descriptive comparison only. This is a genuinely new forward month in both existing cities, not proof of generality across years/other domains.
+- Source official archives: https://divvy-tripdata.s3.amazonaws.com/Divvy_Trips_2019_Q4.zip and https://s3.amazonaws.com/hubway-data/201910-bluebikes-tripdata.zip. Record SHA256 and schema. If incompatible source prevents direct replay stop and document, do not silently substitute.
